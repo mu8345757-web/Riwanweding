@@ -1,0 +1,8 @@
+{
+  "name": "Aarav Weds Ananya — Shubh Vivaah",
+  "description": "An interactive luxury digital wedding invitation featuring an opening book reveal, pull-to-reveal date scroll, festivities carousel, story moments, venue directions, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
